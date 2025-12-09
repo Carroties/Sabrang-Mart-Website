@@ -1,0 +1,26 @@
+.secondary {
+    background: lightgreen;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.secondary h1 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding: 10px 20px;
+}
+
+.secondary img {
+    margin: 10px 20px;
+}
+
+.secondary h2 {
+    margin: 10px 20px;
+}
+
+.secondary p {
+    font-size: 18px;
+    text-align: justify;
+    padding-bottom: 10px;
+    margin: 10px 20px;
+}
